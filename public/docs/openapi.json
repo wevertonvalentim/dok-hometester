@@ -1,0 +1,205 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "DOK - Débitos de Veículos API",
+    "version": "1.0.0",
+    "description": "Consulta e simulacao de debitos veiculares com fallback de provedores"
+  },
+  "servers": [
+    {
+      "url": "http://127.0.0.1:8000",
+      "description": "Local"
+    },
+    {
+      "url": "https://dok-hometest.azurewebsites.net",
+      "description": "Dev"
+    }    
+  ],
+  "paths": {
+    "/api/veiculos/debitos": {
+      "post": {
+        "summary": "Consulta e simula pagamento de debitos",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SimulacaoRequest"
+              },
+              "example": {
+                "placa": "ABC1234"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Simulacao realizada com sucesso",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SimulacaoResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Placa invalida ou payload invalido",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                },
+                "examples": {
+                  "invalid_plate": {
+                    "value": {
+                      "error": "invalid_plate"
+                    }
+                  },
+                  "unknown_fields": {
+                    "value": {
+                      "error": "unknown_fields"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Payload muito grande",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                },
+                "example": {
+                  "error": "payload_too_large"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Tipo de debito desconhecido",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnknownDebtTypeResponse"
+                },
+                "example": {
+                  "error": "unknown_debt_type",
+                  "type": "LICENCIAMENTO"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Todos os provedores indisponiveis",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                },
+                "example": {
+                  "error": "all_providers_unavailable"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "SimulacaoRequest": {
+        "type": "object",
+        "required": ["placa"],
+        "additionalProperties": false,
+        "properties": {
+          "placa": {
+            "type": "string",
+            "example": "ABC1234"
+          }
+        }
+      },
+      "Debito": {
+        "type": "object",
+        "properties": {
+          "tipo": { "type": "string", "example": "IPVA" },
+          "valor_original": { "type": "string", "example": "1500.00" },
+          "valor_atualizado": { "type": "string", "example": "1800.00" },
+          "vencimento": { "type": "string", "format": "date", "example": "2024-01-10" },
+          "dias_atraso": { "type": "integer", "example": 121 }
+        }
+      },
+      "Parcela": {
+        "type": "object",
+        "properties": {
+          "quantidade": { "type": "integer", "example": 6 },
+          "valor_parcela": { "type": "string", "example": "427.72" }
+        }
+      },
+      "OpcaoPagamento": {
+        "type": "object",
+        "properties": {
+          "tipo": { "type": "string", "example": "TOTAL" },
+          "valor_base": { "type": "string", "example": "2355.93" },
+          "pix": {
+            "type": "object",
+            "properties": {
+              "total_com_desconto": { "type": "string", "example": "2238.13" }
+            }
+          },
+          "cartao_credito": {
+            "type": "object",
+            "properties": {
+              "parcelas": {
+                "type": "array",
+                "items": { "$ref": "#/components/schemas/Parcela" }
+              }
+            }
+          }
+        }
+      },
+      "SimulacaoResponse": {
+        "type": "object",
+        "properties": {
+          "placa": { "type": "string", "example": "ABC1234" },
+          "debitos": {
+            "type": "array",
+            "items": { "$ref": "#/components/schemas/Debito" }
+          },
+          "resumo": {
+            "type": "object",
+            "properties": {
+              "total_original": { "type": "string", "example": "1800.50" },
+              "total_atualizado": { "type": "string", "example": "2355.93" }
+            }
+          },
+          "pagamentos": {
+            "type": "object",
+            "properties": {
+              "opcoes": {
+                "type": "array",
+                "items": { "$ref": "#/components/schemas/OpcaoPagamento" }
+              }
+            }
+          }
+        }
+      },
+      "ErrorResponse": {
+        "type": "object",
+        "properties": {
+          "error": { "type": "string" }
+        }
+      },
+      "UnknownDebtTypeResponse": {
+        "type": "object",
+        "properties": {
+          "error": { "type": "string", "example": "unknown_debt_type" },
+          "type": { "type": "string", "example": "LICENCIAMENTO" }
+        }
+      }
+    }
+  }
+}
