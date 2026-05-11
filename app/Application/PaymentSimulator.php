@@ -20,6 +20,9 @@ final class PaymentSimulator
             'pix' => [
                 'total_com_desconto' => Decimal::money($base->multipliedBy('0.95')),
             ],
+            'boleto' => [
+                'total_com_acrescimo' => Decimal::money($base->plus('2')),
+            ],
             'cartao_credito' => [
                 'parcelas' => [
                     [

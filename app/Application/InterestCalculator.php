@@ -38,6 +38,7 @@ final class InterestCalculator
         $interest = match ($type) {
             DebtType::IPVA => $this->ipvaInterest($original, $daysLate),
             DebtType::MULTA => $this->multaInterest($interestBase, $daysLate),
+            DebtType::LICENCIAMENTO => $this->licenciamentoInterest($original, $daysLate),
             default => throw new UnknownDebtTypeException($type),
         };
 
@@ -61,5 +62,13 @@ final class InterestCalculator
             ->multipliedBy('0.01')
             ->multipliedBy($daysLate)
             ->toScale(2, RoundingMode::HALF_UP);
+    }
+
+    private function licenciamentoInterest(BigDecimal $original, int $daysLate): BigDecimal
+    {
+        $interest = $original->multipliedBy('0.002')->multipliedBy($daysLate);
+        $cap = $original->multipliedBy('0.10');
+
+        return $interest->isGreaterThan($cap) ? $cap : $interest;
     }
 }

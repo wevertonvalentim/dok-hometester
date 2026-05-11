@@ -1,235 +1,47 @@
-[2026-05-06 22:09:54] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-06 22:09:54] testing.WARNING: provider_retry {"provider":"provider_a","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-06 22:09:54] testing.WARNING: provider_failure {"provider":"provider_a","plate":"ABC****","reason":"Provider A timeout"} 
-[2026-05-06 22:09:54] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1842.50","plate":"ABC****"} 
-[2026-05-06 22:09:54] testing.WARNING: provider_retry {"provider":"provider_a","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-06 22:09:54] testing.WARNING: provider_failure {"provider":"provider_a","plate":"ABC****","reason":"Provider A timeout"} 
-[2026-05-06 22:09:54] testing.WARNING: provider_retry {"provider":"provider_b","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-06 22:09:54] testing.WARNING: provider_failure {"provider":"provider_b","plate":"ABC****","reason":"Provider B unavailable"} 
-[2026-05-06 22:09:54] testing.ERROR: all_providers_unavailable {"providers":["provider_a","provider_b"],"plate":"ABC****"} 
-[2026-05-06 22:09:54] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"250.00","plate":"ABC****"} 
-[2026-05-06 22:09:54] testing.WARNING: provider_retry {"provider":"provider_a","plate":"XYZ****","attempt":1,"max_attempts":2} 
-[2026-05-06 22:09:54] testing.WARNING: provider_failure {"provider":"provider_a","plate":"XYZ****","reason":"Provider A timeout"} 
-[2026-05-06 22:09:54] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"0.00","plate":"XYZ****"} 
-[2026-05-06 22:09:55] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-06 22:09:55] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-06 22:09:55] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1100.00","plate":"DVG****"} 
-[2026-05-06 22:09:55] testing.WARNING: provider_circuit_opened {"provider":"provider_a","cooldown_seconds":120} 
-[2026-05-06 22:09:55] testing.WARNING: provider_failure {"provider":"provider_a","plate":"CIR****","reason":"Provider A timeout"} 
-[2026-05-06 22:09:55] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"900.00","plate":"CIR****"} 
-[2026-05-06 22:09:55] testing.WARNING: provider_circuit_open {"provider":"provider_a","plate":"CIR****"} 
-[2026-05-06 22:09:55] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"900.00","plate":"CIR****"} 
-[2026-05-06 22:10:04] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-06 22:10:04] testing.WARNING: provider_retry {"provider":"provider_a","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-06 22:10:04] testing.WARNING: provider_failure {"provider":"provider_a","plate":"ABC****","reason":"Provider A timeout"} 
-[2026-05-06 22:10:04] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1842.50","plate":"ABC****"} 
-[2026-05-06 22:10:04] testing.WARNING: provider_retry {"provider":"provider_a","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-06 22:10:04] testing.WARNING: provider_failure {"provider":"provider_a","plate":"ABC****","reason":"Provider A timeout"} 
-[2026-05-06 22:10:04] testing.WARNING: provider_retry {"provider":"provider_b","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-06 22:10:04] testing.WARNING: provider_failure {"provider":"provider_b","plate":"ABC****","reason":"Provider B unavailable"} 
-[2026-05-06 22:10:04] testing.ERROR: all_providers_unavailable {"providers":["provider_a","provider_b"],"plate":"ABC****"} 
-[2026-05-06 22:10:04] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"250.00","plate":"ABC****"} 
-[2026-05-06 22:10:04] testing.WARNING: provider_retry {"provider":"provider_a","plate":"XYZ****","attempt":1,"max_attempts":2} 
-[2026-05-06 22:10:04] testing.WARNING: provider_failure {"provider":"provider_a","plate":"XYZ****","reason":"Provider A timeout"} 
-[2026-05-06 22:10:04] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"0.00","plate":"XYZ****"} 
-[2026-05-06 22:10:04] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-06 22:10:04] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-06 22:10:04] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1100.00","plate":"DVG****"} 
-[2026-05-06 22:10:04] testing.WARNING: provider_circuit_opened {"provider":"provider_a","cooldown_seconds":120} 
-[2026-05-06 22:10:04] testing.WARNING: provider_failure {"provider":"provider_a","plate":"CIR****","reason":"Provider A timeout"} 
-[2026-05-06 22:10:04] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"900.00","plate":"CIR****"} 
-[2026-05-06 22:10:04] testing.WARNING: provider_circuit_open {"provider":"provider_a","plate":"CIR****"} 
-[2026-05-06 22:10:04] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"900.00","plate":"CIR****"} 
-[2026-05-06 22:10:15] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-06 22:10:15] testing.WARNING: provider_retry {"provider":"provider_a","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-06 22:10:15] testing.WARNING: provider_failure {"provider":"provider_a","plate":"ABC****","reason":"Provider A timeout"} 
-[2026-05-06 22:10:15] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1842.50","plate":"ABC****"} 
-[2026-05-06 22:10:15] testing.WARNING: provider_retry {"provider":"provider_a","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-06 22:10:15] testing.WARNING: provider_failure {"provider":"provider_a","plate":"ABC****","reason":"Provider A timeout"} 
-[2026-05-06 22:10:15] testing.WARNING: provider_retry {"provider":"provider_b","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-06 22:10:15] testing.WARNING: provider_failure {"provider":"provider_b","plate":"ABC****","reason":"Provider B unavailable"} 
-[2026-05-06 22:10:15] testing.ERROR: all_providers_unavailable {"providers":["provider_a","provider_b"],"plate":"ABC****"} 
-[2026-05-06 22:10:15] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"250.00","plate":"ABC****"} 
-[2026-05-06 22:10:15] testing.WARNING: provider_retry {"provider":"provider_a","plate":"XYZ****","attempt":1,"max_attempts":2} 
-[2026-05-06 22:10:15] testing.WARNING: provider_failure {"provider":"provider_a","plate":"XYZ****","reason":"Provider A timeout"} 
-[2026-05-06 22:10:15] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"0.00","plate":"XYZ****"} 
-[2026-05-06 22:10:15] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-06 22:10:15] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-06 22:10:15] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1100.00","plate":"DVG****"} 
-[2026-05-06 22:10:15] testing.WARNING: provider_circuit_opened {"provider":"provider_a","cooldown_seconds":120} 
-[2026-05-06 22:10:15] testing.WARNING: provider_failure {"provider":"provider_a","plate":"CIR****","reason":"Provider A timeout"} 
-[2026-05-06 22:10:15] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"900.00","plate":"CIR****"} 
-[2026-05-06 22:10:15] testing.WARNING: provider_circuit_open {"provider":"provider_a","plate":"CIR****"} 
-[2026-05-06 22:10:15] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"900.00","plate":"CIR****"} 
-[2026-05-06 22:12:36] local.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1832.50","plate":"ABC****"} 
-[2026-05-06 22:13:31] local.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1832.50","plate":"ABC****"} 
-[2026-05-06 23:52:21] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1832.50","plate":"ABC****"} 
-[2026-05-06 23:52:23] testing.WARNING: provider_retry {"provider":"provider_a","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-06 23:52:23] testing.WARNING: provider_failure {"provider":"provider_a","plate":"ABC****","reason":"Provider A timeout"} 
-[2026-05-06 23:52:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1832.50","plate":"ABC****"} 
-[2026-05-06 23:52:23] testing.WARNING: provider_retry {"provider":"provider_a","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-06 23:52:23] testing.WARNING: provider_failure {"provider":"provider_a","plate":"ABC****","reason":"Provider A timeout"} 
-[2026-05-06 23:52:23] testing.WARNING: provider_retry {"provider":"provider_b","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-06 23:52:23] testing.WARNING: provider_failure {"provider":"provider_b","plate":"ABC****","reason":"Provider B unavailable"} 
-[2026-05-06 23:52:23] testing.ERROR: all_providers_unavailable {"providers":["provider_a","provider_b"],"plate":"ABC****"} 
-[2026-05-06 23:52:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"250.00","plate":"ABC****"} 
-[2026-05-06 23:52:23] testing.WARNING: provider_retry {"provider":"provider_a","plate":"XYZ****","attempt":1,"max_attempts":2} 
-[2026-05-06 23:52:23] testing.WARNING: provider_failure {"provider":"provider_a","plate":"XYZ****","reason":"Provider A timeout"} 
-[2026-05-06 23:52:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"0.00","plate":"XYZ****"} 
-[2026-05-06 23:52:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1832.50","plate":"ABC****"} 
-[2026-05-06 23:52:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1832.50","plate":"ABC****"} 
-[2026-05-06 23:52:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1100.00","plate":"DVG****"} 
-[2026-05-06 23:52:23] testing.WARNING: provider_circuit_opened {"provider":"provider_a","cooldown_seconds":120} 
-[2026-05-06 23:52:23] testing.WARNING: provider_failure {"provider":"provider_a","plate":"CIR****","reason":"Provider A timeout"} 
-[2026-05-06 23:52:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"900.00","plate":"CIR****"} 
-[2026-05-06 23:52:23] testing.WARNING: provider_circuit_open {"provider":"provider_a","plate":"CIR****"} 
-[2026-05-06 23:52:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"900.00","plate":"CIR****"} 
-[2026-05-06 23:53:53] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-06 23:53:53] testing.WARNING: provider_retry {"provider":"provider_a","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-06 23:53:53] testing.WARNING: provider_failure {"provider":"provider_a","plate":"ABC****","reason":"Provider A timeout"} 
-[2026-05-06 23:53:53] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-06 23:53:53] testing.WARNING: provider_retry {"provider":"provider_a","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-06 23:53:53] testing.WARNING: provider_failure {"provider":"provider_a","plate":"ABC****","reason":"Provider A timeout"} 
-[2026-05-06 23:53:53] testing.WARNING: provider_retry {"provider":"provider_b","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-06 23:53:53] testing.WARNING: provider_failure {"provider":"provider_b","plate":"ABC****","reason":"Provider B unavailable"} 
-[2026-05-06 23:53:53] testing.ERROR: all_providers_unavailable {"providers":["provider_a","provider_b"],"plate":"ABC****"} 
-[2026-05-06 23:53:53] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"250.00","plate":"ABC****"} 
-[2026-05-06 23:53:53] testing.WARNING: provider_retry {"provider":"provider_a","plate":"XYZ****","attempt":1,"max_attempts":2} 
-[2026-05-06 23:53:53] testing.WARNING: provider_failure {"provider":"provider_a","plate":"XYZ****","reason":"Provider A timeout"} 
-[2026-05-06 23:53:53] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"0.00","plate":"XYZ****"} 
-[2026-05-06 23:53:53] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-06 23:53:53] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-06 23:53:53] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1100.00","plate":"DVG****"} 
-[2026-05-06 23:53:53] testing.WARNING: provider_circuit_opened {"provider":"provider_a","cooldown_seconds":120} 
-[2026-05-06 23:53:53] testing.WARNING: provider_failure {"provider":"provider_a","plate":"CIR****","reason":"Provider A timeout"} 
-[2026-05-06 23:53:53] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"900.00","plate":"CIR****"} 
-[2026-05-06 23:53:53] testing.WARNING: provider_circuit_open {"provider":"provider_a","plate":"CIR****"} 
-[2026-05-06 23:53:53] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"900.00","plate":"CIR****"} 
-[2026-05-06 23:57:31] local.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-07 00:04:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-07 00:04:23] testing.WARNING: provider_retry {"provider":"provider_a","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-07 00:04:23] testing.WARNING: provider_failure {"provider":"provider_a","plate":"ABC****","reason":"Provider A timeout"} 
-[2026-05-07 00:04:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-07 00:04:23] testing.WARNING: provider_retry {"provider":"provider_a","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-07 00:04:23] testing.WARNING: provider_failure {"provider":"provider_a","plate":"ABC****","reason":"Provider A timeout"} 
-[2026-05-07 00:04:23] testing.WARNING: provider_retry {"provider":"provider_b","plate":"ABC****","attempt":1,"max_attempts":2} 
-[2026-05-07 00:04:23] testing.WARNING: provider_failure {"provider":"provider_b","plate":"ABC****","reason":"Provider B unavailable"} 
-[2026-05-07 00:04:23] testing.ERROR: all_providers_unavailable {"providers":["provider_a","provider_b"],"plate":"ABC****"} 
-[2026-05-07 00:04:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"250.00","plate":"ABC****"} 
-[2026-05-07 00:04:23] testing.WARNING: provider_retry {"provider":"provider_a","plate":"XYZ****","attempt":1,"max_attempts":2} 
-[2026-05-07 00:04:23] testing.WARNING: provider_failure {"provider":"provider_a","plate":"XYZ****","reason":"Provider A timeout"} 
-[2026-05-07 00:04:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"0.00","plate":"XYZ****"} 
-[2026-05-07 00:04:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-07 00:04:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-07 00:04:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"1100.00","plate":"DVG****"} 
-[2026-05-07 00:04:23] testing.WARNING: provider_circuit_opened {"provider":"provider_a","cooldown_seconds":120} 
-[2026-05-07 00:04:23] testing.WARNING: provider_failure {"provider":"provider_a","plate":"CIR****","reason":"Provider A timeout"} 
-[2026-05-07 00:04:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"900.00","plate":"CIR****"} 
-[2026-05-07 00:04:23] testing.WARNING: provider_circuit_open {"provider":"provider_a","plate":"CIR****"} 
-[2026-05-07 00:04:23] testing.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"900.00","plate":"CIR****"} 
-[2026-05-07 00:04:47] local.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
-[2026-05-07 04:49:54] local.ERROR: Undefined array key "category" {"exception":"[object] (ErrorException(code: 0): Undefined array key \"category\" at C:/Projetos/Dok/app/Infrastructure/Providers/FakeProviderBClient.php:28)
+[2026-05-11 11:13:38] local.WARNING: provider_retry {"provider":"provider_a","plate":"ABC****","attempt":1,"max_attempts":2} 
+[2026-05-11 11:13:38] local.WARNING: provider_failure {"provider":"provider_a","plate":"ABC****","reason":"Provider A timeout"} 
+[2026-05-11 11:14:37] local.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"2040.50","plate":"ABC****"} 
+[2026-05-11 11:14:54] local.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"2030.50","plate":"ABC****"} 
+[2026-05-11 11:16:53] local.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"2030.50","plate":"ABC****"} 
+[2026-05-11 11:16:54] local.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"2030.50","plate":"ABC****"} 
+[2026-05-11 11:19:45] local.ERROR: Command "test" is not defined.
+
+Did you mean one of these?
+    make:test
+    schedule:test {"exception":"[object] (Symfony\\Component\\Console\\Exception\\CommandNotFoundException(code: 0): Command \"test\" is not defined.
+
+Did you mean one of these?
+    make:test
+    schedule:test at C:/Projetos/Dok/dok-hometester/vendor/symfony/console/Application.php:759)
 [stacktrace]
-#0 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate/Foundation/Bootstrap/HandleExceptions->handleError()
-#1 C:/Projetos/Dok/app/Infrastructure/Providers/FakeProviderBClient.php(28): Illuminate/Foundation/Bootstrap/HandleExceptions->{closure:Illuminate/Foundation/Bootstrap/HandleExceptions::forwardsTo():257}()
-#2 C:/Projetos/Dok/app/Infrastructure/Providers/ProviderBAdapter.php(18): App/Infrastructure/Providers/FakeProviderBClient->fetch()
-#3 C:/Projetos/Dok/app/Application/DebtSimulationService.php(201): App/Infrastructure/Providers/ProviderBAdapter->fetchDebts()
-#4 C:/Projetos/Dok/app/Application/DebtSimulationService.php(113): App/Application/DebtSimulationService->fetchWithRetry()
-#5 C:/Projetos/Dok/app/Application/DebtSimulationService.php(28): App/Application/DebtSimulationService->fetchWithFallback()
-#6 C:/Projetos/Dok/app/Http/Controllers/VehicleDebtController.php(18): App/Application/DebtSimulationService->simulate()
-#7 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/ControllerDispatcher.php(47): App/Http/Controllers/VehicleDebtController->__invoke()
-#8 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/Route.php(266): Illuminate/Routing/ControllerDispatcher->dispatch()
-#9 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/Route.php(212): Illuminate/Routing/Route->runController()
-#10 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/Router.php(808): Illuminate/Routing/Route->run()
-#11 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(170): Illuminate/Routing/Router->{closure:Illuminate/Routing/Router::runRouteWithinStack():807}()
-#12 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php(51): Illuminate/Pipeline/Pipeline->{closure:Illuminate/Pipeline/Pipeline::prepareDestination():168}()
-#13 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): Illuminate/Routing/Middleware/SubstituteBindings->handle()
-#14 C:/Projetos/Dok/app/Http/Middleware/RejectLargeBody.php(25): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#15 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): App/Http/Middleware/RejectLargeBody->handle()
-#16 C:/Projetos/Dok/app/Http/Middleware/RateLimitApiRequests.php(34): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#17 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): App/Http/Middleware/RateLimitApiRequests->handle()
-#18 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(127): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#19 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/Router.php(807): Illuminate/Pipeline/Pipeline->then()
-#20 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/Router.php(786): Illuminate/Routing/Router->runRouteWithinStack()
-#21 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/Router.php(750): Illuminate/Routing/Router->runRoute()
-#22 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/Router.php(739): Illuminate/Routing/Router->dispatchToRoute()
-#23 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(201): Illuminate/Routing/Router->dispatch()
-#24 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(170): Illuminate/Foundation/Http/Kernel->{closure:Illuminate/Foundation/Http/Kernel::dispatchToRouter():198}()
-#25 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate/Pipeline/Pipeline->{closure:Illuminate/Pipeline/Pipeline::prepareDestination():168}()
-#26 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php(31): Illuminate/Foundation/Http/Middleware/TransformsRequest->handle()
-#27 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull->handle()
-#28 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#29 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php(51): Illuminate/Foundation/Http/Middleware/TransformsRequest->handle()
-#30 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): Illuminate/Foundation/Http/Middleware/TrimStrings->handle()
-#31 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePostSize.php(27): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#32 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): Illuminate/Http/Middleware/ValidatePostSize->handle()
-#33 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php(110): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#34 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance->handle()
-#35 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php(62): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#36 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): Illuminate/Http/Middleware/HandleCors->handle()
-#37 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php(58): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#38 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): Illuminate/Http/Middleware/TrustProxies->handle()
-#39 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks.php(22): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#40 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks->handle()
-#41 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(127): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#42 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(176): Illuminate/Pipeline/Pipeline->then()
-#43 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(145): Illuminate/Foundation/Http/Kernel->sendRequestThroughRouter()
-#44 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1220): Illuminate/Foundation/Http/Kernel->handle()
-#45 C:/Projetos/Dok/public/index.php(12): Illuminate/Foundation/Application->handleRequest()
-#46 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(23): require_once('...')
-#47 {main}
+#0 C:/Projetos/Dok/dok-hometester/vendor/symfony/console/Application.php(298): Symfony/Component/Console/Application->find()
+#1 C:/Projetos/Dok/dok-hometester/vendor/symfony/console/Application.php(195): Symfony/Component/Console/Application->doRun()
+#2 C:/Projetos/Dok/dok-hometester/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(198): Symfony/Component/Console/Application->run()
+#3 C:/Projetos/Dok/dok-hometester/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1235): Illuminate/Foundation/Console/Kernel->handle()
+#4 C:/Projetos/Dok/dok-hometester/artisan(16): Illuminate/Foundation/Application->handleCommand()
+#5 {main}
 "} 
-[2026-05-07 04:51:39] local.ERROR: Undefined array key "value" {"exception":"[object] (ErrorException(code: 0): Undefined array key \"value\" at C:/Projetos/Dok/app/Infrastructure/Providers/FakeProviderBClient.php:29)
+[2026-05-11 11:20:32] local.ERROR: Command "test" is not defined.
+
+Did you mean one of these?
+    make:test
+    schedule:test {"exception":"[object] (Symfony\\Component\\Console\\Exception\\CommandNotFoundException(code: 0): Command \"test\" is not defined.
+
+Did you mean one of these?
+    make:test
+    schedule:test at C:/Projetos/Dok/dok-hometester/vendor/symfony/console/Application.php:759)
 [stacktrace]
-#0 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate/Foundation/Bootstrap/HandleExceptions->handleError()
-#1 C:/Projetos/Dok/app/Infrastructure/Providers/FakeProviderBClient.php(29): Illuminate/Foundation/Bootstrap/HandleExceptions->{closure:Illuminate/Foundation/Bootstrap/HandleExceptions::forwardsTo():257}()
-#2 C:/Projetos/Dok/app/Infrastructure/Providers/ProviderBAdapter.php(18): App/Infrastructure/Providers/FakeProviderBClient->fetch()
-#3 C:/Projetos/Dok/app/Application/DebtSimulationService.php(201): App/Infrastructure/Providers/ProviderBAdapter->fetchDebts()
-#4 C:/Projetos/Dok/app/Application/DebtSimulationService.php(113): App/Application/DebtSimulationService->fetchWithRetry()
-#5 C:/Projetos/Dok/app/Application/DebtSimulationService.php(28): App/Application/DebtSimulationService->fetchWithFallback()
-#6 C:/Projetos/Dok/app/Http/Controllers/VehicleDebtController.php(18): App/Application/DebtSimulationService->simulate()
-#7 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/ControllerDispatcher.php(47): App/Http/Controllers/VehicleDebtController->__invoke()
-#8 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/Route.php(266): Illuminate/Routing/ControllerDispatcher->dispatch()
-#9 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/Route.php(212): Illuminate/Routing/Route->runController()
-#10 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/Router.php(808): Illuminate/Routing/Route->run()
-#11 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(170): Illuminate/Routing/Router->{closure:Illuminate/Routing/Router::runRouteWithinStack():807}()
-#12 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php(51): Illuminate/Pipeline/Pipeline->{closure:Illuminate/Pipeline/Pipeline::prepareDestination():168}()
-#13 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): Illuminate/Routing/Middleware/SubstituteBindings->handle()
-#14 C:/Projetos/Dok/app/Http/Middleware/RejectLargeBody.php(25): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#15 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): App/Http/Middleware/RejectLargeBody->handle()
-#16 C:/Projetos/Dok/app/Http/Middleware/RateLimitApiRequests.php(34): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#17 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): App/Http/Middleware/RateLimitApiRequests->handle()
-#18 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(127): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#19 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/Router.php(807): Illuminate/Pipeline/Pipeline->then()
-#20 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/Router.php(786): Illuminate/Routing/Router->runRouteWithinStack()
-#21 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/Router.php(750): Illuminate/Routing/Router->runRoute()
-#22 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Routing/Router.php(739): Illuminate/Routing/Router->dispatchToRoute()
-#23 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(201): Illuminate/Routing/Router->dispatch()
-#24 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(170): Illuminate/Foundation/Http/Kernel->{closure:Illuminate/Foundation/Http/Kernel::dispatchToRouter():198}()
-#25 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate/Pipeline/Pipeline->{closure:Illuminate/Pipeline/Pipeline::prepareDestination():168}()
-#26 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php(31): Illuminate/Foundation/Http/Middleware/TransformsRequest->handle()
-#27 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull->handle()
-#28 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php(21): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#29 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php(51): Illuminate/Foundation/Http/Middleware/TransformsRequest->handle()
-#30 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): Illuminate/Foundation/Http/Middleware/TrimStrings->handle()
-#31 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePostSize.php(27): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#32 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): Illuminate/Http/Middleware/ValidatePostSize->handle()
-#33 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php(110): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#34 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance->handle()
-#35 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php(62): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#36 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): Illuminate/Http/Middleware/HandleCors->handle()
-#37 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php(58): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#38 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): Illuminate/Http/Middleware/TrustProxies->handle()
-#39 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks.php(22): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#40 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(209): Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks->handle()
-#41 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(127): Illuminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carry():184}:185}()
-#42 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(176): Illuminate/Pipeline/Pipeline->then()
-#43 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(145): Illuminate/Foundation/Http/Kernel->sendRequestThroughRouter()
-#44 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1220): Illuminate/Foundation/Http/Kernel->handle()
-#45 C:/Projetos/Dok/public/index.php(12): Illuminate/Foundation/Application->handleRequest()
-#46 C:/Projetos/Dok/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(23): require_once('...')
-#47 {main}
+#0 C:/Projetos/Dok/dok-hometester/vendor/symfony/console/Application.php(298): Symfony/Component/Console/Application->find()
+#1 C:/Projetos/Dok/dok-hometester/vendor/symfony/console/Application.php(195): Symfony/Component/Console/Application->doRun()
+#2 C:/Projetos/Dok/dok-hometester/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(198): Symfony/Component/Console/Application->run()
+#3 C:/Projetos/Dok/dok-hometester/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1235): Illuminate/Foundation/Console/Kernel->handle()
+#4 C:/Projetos/Dok/dok-hometester/artisan(16): Illuminate/Foundation/Application->handleCommand()
+#5 {main}
 "} 
-[2026-05-07 04:52:23] local.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1941.00","plate":"ABC****"} 
-[2026-05-07 04:52:24] local.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1941.00","plate":"ABC****"} 
-[2026-05-07 04:57:40] local.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_a","selected_total":"1840.50","plate":"ABC****"} 
+[2026-05-11 11:20:45] local.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"2030.50","plate":"ABC****"} 
+[2026-05-11 11:28:33] local.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_b","selected_total":"2030.50","plate":"ABC****"} 
+[2026-05-11 11:29:00] local.WARNING: provider_retry {"provider":"provider_a","plate":"ABC****","attempt":1,"max_attempts":2} 
+[2026-05-11 11:29:00] local.WARNING: provider_failure {"provider":"provider_a","plate":"ABC****","reason":"Provider A timeout"} 
+[2026-05-11 11:29:00] local.WARNING: provider_retry {"provider":"provider_b","plate":"ABC****","attempt":1,"max_attempts":2} 
+[2026-05-11 11:29:00] local.WARNING: provider_failure {"provider":"provider_b","plate":"ABC****","reason":"Provider B unavailable"} 
+[2026-05-11 11:29:00] local.INFO: provider_divergence_resolved {"strategy":"lowest_total","selected_provider":"provider_c","selected_total":"2090.50","plate":"ABC****"} 

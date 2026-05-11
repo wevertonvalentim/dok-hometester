@@ -6,7 +6,7 @@ return [
     'reference_date' => '2024-05-10T00:00:00Z',
 
     'divergence' => [
-        'strategy' => 'lowest_total',
+        'strategy' => 'lowest_total', //lowest_total
     ],
 
     'resilience' => [
@@ -31,10 +31,11 @@ return [
     'provider_order' => [
         'provider_a',
         'provider_b',
+        'provider_c',
     ],
 
     'provider_a' => [
-        'fail' => false,
+        'fail' => true,
         'data' => [
             'ABC1234' => [
                 [
@@ -46,24 +47,57 @@ return [
                     'type' => 'MULTA',
                     'amount' => 300.50,
                     'due_date' => '2024-02-15',
+                ],
+                [
+                    'type' => 'LICENCIAMENTO',
+                    'amount' => 200.00,
+                    'due_date' => '2024-03-20',
                 ]
             ],
         ],
     ],
 
     'provider_b' => [
-        'fail' => false,
+        'fail' => true,
         'data' => [
             'ABC1234' => [
                 [
                     'category' => 'IPVA',
-                    'value' => '1540.00',
+                    'value' => '1530.00',
                     'expiration' => '2024-01-10',
                 ],
                 [
                     'category' => 'MULTA',
                     'value' => '300.50',
                     'expiration' => '2024-02-15',
+                ],
+                [
+                    'category' => 'LICENCIAMENTO',
+                    'value' => '200.00',
+                    'expiration' => '2024-03-20',
+                ]
+            ],
+        ],
+    ],
+
+    'provider_c' => [
+        'fail' => false,
+        'data' => [
+            'ABC1234' => [
+                [
+                    'type' => 'IPVA',
+                    'amount' => 1590.00,
+                    'due_date' => '2024-01-10',
+                ],
+                [
+                    'type' => 'MULTA',
+                    'amount' => 300.50,
+                    'due_date' => '2024-02-15',
+                ],
+                [
+                    'type' => 'LICENCIAMENTO',
+                    'amount' => 200.00,
+                    'due_date' => '2024-03-20',
                 ]
             ],
         ],

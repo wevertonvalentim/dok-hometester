@@ -150,6 +150,12 @@
               "total_com_desconto": { "type": "string", "example": "2238.13" }
             }
           },
+          "boleto": {
+            "type": "object",
+            "properties": {
+              "total_com_acrescimo": { "type": "string", "example": "2357.93" }
+            }
+          },
           "cartao_credito": {
             "type": "object",
             "properties": {

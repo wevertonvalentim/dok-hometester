@@ -26,7 +26,8 @@ final class VehicleDebtSimulationTest extends TestCase
             ->assertJsonPath('resumo.total_original', '1840.50')
             ->assertJsonPath('resumo.total_atualizado', '3457.50')
             ->assertJsonPath('pagamentos.opcoes.0.tipo', 'TOTAL')
-            ->assertJsonPath('pagamentos.opcoes.0.pix.total_com_desconto', '3284.63');
+            ->assertJsonPath('pagamentos.opcoes.0.pix.total_com_desconto', '3284.63')
+            ->assertJsonPath('pagamentos.opcoes.0.boleto.total_com_acrescimo', '3459.50');
     }
 
     public function test_fallbacks_to_provider_b_when_provider_a_fails(): void
@@ -34,6 +35,7 @@ final class VehicleDebtSimulationTest extends TestCase
         config([
             'debt.provider_a.fail' => true,
             'debt.provider_b.fail' => false,
+            'debt.provider_c.fail' => false,
         ]);
 
         $response = $this->postJson('/api/veiculos/debitos', [
@@ -43,11 +45,43 @@ final class VehicleDebtSimulationTest extends TestCase
         $response->assertOk()->assertJsonPath('placa', 'ABC1234');
     }
 
+    public function test_fallbacks_to_provider_c_when_provider_a_and_b_fail(): void
+    {
+        config([
+            'debt.provider_order' => ['provider_a', 'provider_b', 'provider_c'],
+            'debt.provider_a.fail' => true,
+            'debt.provider_b.fail' => true,
+            'debt.provider_c.fail' => false,
+            'debt.provider_c.data.ABC1234' => [
+                [
+                    'type' => 'IPVA',
+                    'amount' => 1500,
+                    'due_date' => '2024-01-10',
+                ],
+                [
+                    'type' => 'MULTA',
+                    'amount' => 300.50,
+                    'due_date' => '2024-02-15',
+                ],
+            ],
+        ]);
+
+        $response = $this->postJson('/api/veiculos/debitos', [
+            'placa' => 'ABC1234',
+        ]);
+
+        $response
+            ->assertOk()
+            ->assertJsonPath('placa', 'ABC1234')
+            ->assertJsonPath('resumo.total_original', '1800.50');
+    }
+
     public function test_returns_503_when_all_providers_fail(): void
     {
         config([
             'debt.provider_a.fail' => true,
             'debt.provider_b.fail' => true,
+            'debt.provider_c.fail' => true,
         ]);
 
         $response = $this->postJson('/api/veiculos/debitos', [

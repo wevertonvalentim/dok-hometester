@@ -8,10 +8,11 @@ final class DebtType
 {
     public const IPVA = 'IPVA';
     public const MULTA = 'MULTA';
+    public const LICENCIAMENTO = 'LICENCIAMENTO';
 
     public static function known(): array
     {
-        return [self::IPVA, self::MULTA];
+        return [self::IPVA, self::MULTA, self::LICENCIAMENTO];
     }
 
     public static function isKnown(string $type): bool
