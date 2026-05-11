@@ -35,7 +35,7 @@ return [
     ],
 
     'provider_a' => [
-        'fail' => true,
+        'fail' => false,
         'data' => [
             'ABC1234' => [
                 [
@@ -58,7 +58,7 @@ return [
     ],
 
     'provider_b' => [
-        'fail' => true,
+        'fail' => false,
         'data' => [
             'ABC1234' => [
                 [
